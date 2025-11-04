@@ -1,0 +1,5 @@
+{
+  "buildCommand": "node scripts/parse-jobs.js && npm run build",
+  "outputDirectory": "out",
+  "framework": "nextjs"
+}
